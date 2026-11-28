@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-11-28 12:06",
-  "total": 216,
+  "actualizado": "2026-11-28 20:24",
+  "total": 218,
   "eventos": [
+    {
+      "id": "cbb023b0c9d5",
+      "fecha_publicacion": "2026-11-28T18:26:12-03:00",
+      "fecha_deteccion": "2026-11-28T20:24:13-03:00",
+      "titulo": "🚨😱#Internacional I Nuevo registro del aluvión en Las Condes muestra a tr4bajador arr4str4d0 por el agua Un nuevo registro del aluvión que afectó a la comuna de Las Condes en la Región Metropolitana se dio a conocer durante la mañana de este viernes.",
+      "evento": "Aluvión / flujo de detritos en Las Condes",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "Las Condes",
+      "lat": "-33.408455",
+      "lon": "-70.567149",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/noticiastrujillo.nt/posts/internacional-i-nuevo-registro-del-aluvi%C3%B3n-en-las-condes-muestra-a-tr4bajador-ar/1860125472136118/",
+          "fecha": "2026-11-28T18:26:12-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "8bc483bc0c06",
+      "fecha_publicacion": "2026-11-28T17:01:27-03:00",
+      "fecha_deteccion": "2026-11-28T20:24:13-03:00",
+      "titulo": "⚠️ El episodio ocurrió en el sector de Lo Valdés, en Chile, donde varios esquiadores quedaron frente al avance de una avalancha y lograron escapar. El aumento de las temperaturas acelera el derretimiento de la nieve y genera condiciones de inestabilidad",
+      "evento": "Alud / avalancha en Chile",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/DgTEIcaBTJQ/",
+          "fecha": "2026-11-28T17:01:27-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "302673bd36e4",
       "fecha_publicacion": "2026-11-28T09:03:28-03:00",
@@ -190,6 +236,11 @@
           "medio": "24horas",
           "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/socavon-vina-del-mar-fisco-pagara-30-millones",
           "fecha": "2026-11-28T06:48:00-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/24HorasTVN/status/2126618447610085497",
+          "fecha": "2026-11-28T07:05:23-03:00"
         }
       ],
       "estado": "nuevo",
