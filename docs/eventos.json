@@ -218,6 +218,11 @@
           "medio": "ITV Patagonia",
           "url": "https://www.itvpatagonia.com/noticias/regional/28-11-2026/repararan-plaza-goleta-ancud-tras-desprendimiento-de-revestimiento-en-uno-de-sus-muros/",
           "fecha": "2026-11-28T19:40:26-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/ITVnoticias/status/2126808712027554293",
+          "fecha": "2026-11-28T19:41:25-03:00"
         }
       ],
       "estado": "nuevo",
@@ -320,6 +325,11 @@
           "medio": "La Tercera on MSN",
           "url": "https://www.msn.com/es-cl/noticias/other/justicia-culpa-a-fisco-por-socav%C3%B3n-en-vi%C3%B1a-y-lo-obliga-a-indemnizar-a-due%C3%B1o-de-departamento-desalojado/ar-AA2iivOR",
           "fecha": "2026-11-26T03:50:00-03:00"
+        },
+        {
+          "medio": "BioBioChile on MSN",
+          "url": "https://www.msn.com/es-cl/noticias/other/socav%C3%B3n-en-re%C3%B1aca-justicia-responsabiliza-al-estado-y-ordena-pagar-30-millones-a-afectado/ar-AA2ipvnp",
+          "fecha": "2026-11-28T00:52:46-03:00"
         }
       ],
       "estado": "nuevo",
