@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-11-28 20:24",
-  "total": 218,
+  "actualizado": "2026-11-29 02:47",
+  "total": 220,
   "eventos": [
+    {
+      "id": "16ef77c9e130",
+      "fecha_publicacion": "2026-11-29T00:18:28-03:00",
+      "fecha_deteccion": "2026-11-29T02:47:38-03:00",
+      "titulo": "#PROVINCIAL Los socavones se han transformado en una preocupación creciente en Chile. En octubre, un socavón de 500 metros en Arauco dejó más de 150 viviendas con daños estructurales; en Conchalí, una multicancha se hundió por un colector de ag",
+      "evento": "Socavón en Arauco",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Biobio",
+      "comuna": "Arauco",
+      "lat": "-37.246248",
+      "lon": "-73.317640",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/DgT2G7RhGvC/",
+          "fecha": "2026-11-29T00:18:28-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "de7c9c1c1532",
+      "fecha_publicacion": "2026-11-28T23:01:34-03:00",
+      "fecha_deteccion": "2026-11-29T02:47:38-03:00",
+      "titulo": "Declaran alerta amarilla en dos comunas de la Región de Valparaíso por crecida del río Aconcagua",
+      "evento": "Desborde / inundación en Valparaiso",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Valparaiso",
+      "comuna": "Valparaiso",
+      "lat": "-32.597609",
+      "lon": "-70.852975",
+      "fuentes": [
+        {
+          "medio": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/senapred-declara-alerta-preventiva-por-crecida-del-rio-aconcagua-en-sectores-de-valparaiso/",
+          "fecha": "2026-11-28T23:01:34-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "cbb023b0c9d5",
       "fecha_publicacion": "2026-11-28T18:26:12-03:00",
@@ -27,7 +73,7 @@
     },
     {
       "id": "8bc483bc0c06",
-      "fecha_publicacion": "2026-11-28T17:01:27-03:00",
+      "fecha_publicacion": "2026-11-28T17:00:54-03:00",
       "fecha_deteccion": "2026-11-28T20:24:13-03:00",
       "titulo": "⚠️ El episodio ocurrió en el sector de Lo Valdés, en Chile, donde varios esquiadores quedaron frente al avance de una avalancha y lograron escapar. El aumento de las temperaturas acelera el derretimiento de la nieve y genera condiciones de inestabilidad",
       "evento": "Alud / avalancha en Chile",
@@ -38,6 +84,11 @@
       "lat": "",
       "lon": "",
       "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/tiemposur/videos/el-episodio-ocurri%C3%B3-en-el-sector-de-lo-vald%C3%A9s-en-chile-donde-varios-esquiadores/2105527723428901/",
+          "fecha": "2026-11-28T17:00:54-03:00"
+        },
         {
           "medio": "Instagram",
           "url": "https://www.instagram.com/reel/DgTEIcaBTJQ/",
@@ -162,6 +213,11 @@
           "medio": "Radio Magallanes",
           "url": "https://radiomagallanes.cl/preocupacion-por-desprendimiento-de-revestimiento-en-la-plaza-goleta-ancud-municipio-exigira-reparaciones-a-empresa-constructora/",
           "fecha": "2026-11-27T00:56:55-03:00"
+        },
+        {
+          "medio": "ITV Patagonia",
+          "url": "https://www.itvpatagonia.com/noticias/regional/28-11-2026/repararan-plaza-goleta-ancud-tras-desprendimiento-de-revestimiento-en-uno-de-sus-muros/",
+          "fecha": "2026-11-28T19:40:26-03:00"
         }
       ],
       "estado": "nuevo",
