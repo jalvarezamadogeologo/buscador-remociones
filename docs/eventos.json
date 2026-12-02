@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-11-30 22:09",
-  "total": 224,
+  "actualizado": "2026-12-01 22:19",
+  "total": 227,
   "eventos": [
+    {
+      "id": "0b659b1afaa4",
+      "fecha_publicacion": "2026-12-01T20:49:00-03:00",
+      "fecha_deteccion": "2026-12-01T22:19:32-03:00",
+      "titulo": "Demoras en el paso a Chile por un alud que tapó la ruta en alta montaña",
+      "evento": "Alud / avalancha en Chile",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "MDZ Online",
+          "url": "https://www.mdzol.com/sociedad/2026/12/1/demoras-en-el-paso-a-chile-por-un-alud-que-tapo-la-ruta-en-alta-montan-1999275.html",
+          "fecha": "2026-12-01T20:49:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "7f463f89dbc2",
+      "fecha_publicacion": "2026-11-30T22:53:30-03:00",
+      "fecha_deteccion": "2026-12-01T22:19:32-03:00",
+      "titulo": "#Pachuca | El desprendimiento de una llanta sorprendió a los automovilistas que circulaban por el bulevar Valle de San Javier, en Pachuca, luego de que una camioneta presentara esta falla en plena marcha. El incidente evidencia el peligro que representa",
+      "evento": "Caída de rocas en San Javier",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Maule",
+      "comuna": "San Javier",
+      "lat": "-35.592393",
+      "lon": "-71.735308",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/sumatvuaeh_noti/status/2127581825081966904/video/1",
+          "fecha": "2026-11-30T22:53:30-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "c167cc2a8aab",
       "fecha_publicacion": "2026-11-30T20:03:54-03:00",
@@ -42,6 +88,29 @@
           "medio": "Instagram",
           "url": "https://www.instagram.com/reel/DgX5IyFpc4o/",
           "fecha": "2026-11-30T14:01:47-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "ded7cc8fdd5e",
+      "fecha_publicacion": "2026-11-30T12:07:00-03:00",
+      "fecha_deteccion": "2026-12-01T22:19:32-03:00",
+      "titulo": "MINVU refuerza despliegue y apoyos ante afectaciones por des-borde del Río Choapa",
+      "evento": "Desborde / inundación en Salamanca",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Coquimbo",
+      "comuna": "Salamanca",
+      "lat": "-31.780467",
+      "lon": "-70.964990",
+      "fuentes": [
+        {
+          "medio": "agustinafm",
+          "url": "https://agustinafm.cl/2026/11/30/minvu-refuerza-despliegue-y-apoyos-ante-afectaciones-por-des-borde-del-rio-choapa/",
+          "fecha": "2026-11-30T12:07:00-03:00"
         }
       ],
       "estado": "nuevo",
