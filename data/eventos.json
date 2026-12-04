@@ -1,6 +1,31 @@
 {
-  "total": 236,
+  "total": 237,
   "eventos": [
+    {
+      "id": "38662defa8ef",
+      "fecha_publicacion": "2026-12-04T09:15:04-03:00",
+      "fecha_deteccion": "2026-12-04T17:21:36-03:00",
+      "titulo": "🚧 Vecinos de la colonia Narvarte Oriente, CDMX, reportan un socavón sobre Av. Universidad y Concepción Beistegui. Protección Civil acordonó la zona, pero las reparaciones aún no comienzan 📹: Iván Aldama (@IvanAldamaF) No te pierdas la mejor inform",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Biobio",
+      "comuna": "Concepcion",
+      "lat": "-36.827070",
+      "lon": "-73.050206",
+      "fuente_1": "X",
+      "url_1": "https://x.com/adnnoticiasmx/status/2128825412524413150/video/1",
+      "fecha_1": "2026-12-04T09:15:04-03:00",
+      "fuente_2": "Instagram",
+      "url_2": "https://www.instagram.com/reel/DgiQmolgj5j/",
+      "fecha_2": "2026-12-04T14:39:04-03:00",
+      "fuente_3": "",
+      "url_3": "",
+      "fecha_3": "",
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": "",
+      "issue": "216"
+    },
     {
       "id": "d1a86b6f59c7",
       "fecha_publicacion": "2026-12-03T21:26:06-03:00",
