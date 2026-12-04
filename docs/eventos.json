@@ -1,7 +1,76 @@
 {
-  "actualizado": "2026-12-03 03:20",
-  "total": 233,
+  "actualizado": "2026-12-04 04:33",
+  "total": 236,
   "eventos": [
+    {
+      "id": "d1a86b6f59c7",
+      "fecha_publicacion": "2026-12-03T21:26:06-03:00",
+      "fecha_deteccion": "2026-12-04T04:33:19-03:00",
+      "titulo": "San Felipe: crecida del río Putaendo obligó a evacuar a cinco familias",
+      "evento": "Desborde / inundación en San Felipe",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Valparaiso",
+      "comuna": "San Felipe",
+      "lat": "-32.750687",
+      "lon": "-70.725269",
+      "fuentes": [
+        {
+          "medio": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/inundaciones/san-felipe-crecida-del-rio-putaendo-obligo-a-evacuar-a-cinco-familias/2026-12-03/212606.html",
+          "fecha": "2026-12-03T21:26:06-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "edaf51a7c557",
+      "fecha_publicacion": "2026-12-03T12:21:26-03:00",
+      "fecha_deteccion": "2026-12-04T04:33:19-03:00",
+      "titulo": "Hidro Las Peñas instala una tarabita para conectar a La Florida tras el aluvión.",
+      "evento": "Aluvión / flujo de detritos en La Florida",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "La Florida",
+      "lat": "-33.520418",
+      "lon": "-70.600618",
+      "fuentes": [
+        {
+          "medio": "Diario – El Amazonico",
+          "url": "https://www.elamazonico.com/portal/hidro-las-penas-instala-una-tarabita-para-conectar-a-la-florida-tras-el-aluvion-2/",
+          "fecha": "2026-12-03T12:21:26-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "f4b3408ee6d3",
+      "fecha_publicacion": "2026-12-03T04:36:23-03:00",
+      "fecha_deteccion": "2026-12-04T04:33:19-03:00",
+      "titulo": "‼️El derrumbe de un edificio en un municipio de Salamanca marca una madrugada de numerosas incidencias https://t.co/fVEQlnOV5A",
+      "evento": "Deslizamiento en Salamanca",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Coquimbo",
+      "comuna": "Salamanca",
+      "lat": "-31.780467",
+      "lon": "-70.964990",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/LaGacetaSA/status/2128392889029865883/video/1",
+          "fecha": "2026-12-03T04:36:23-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "baja",
+      "motivo": "derrumbe de una estructura sin evidencia de terreno ('derrumbe de un edificio')"
+    },
     {
       "id": "7457aa8cfe16",
       "fecha_publicacion": "2026-12-02T22:20:00-03:00",
@@ -65,6 +134,16 @@
           "medio": "Facebook",
           "url": "https://www.facebook.com/RedUnotv/posts/derrumbe-afecta-el-tr%C3%A1nsito-en-la-carretera-antigua-a-santa-cruz/1580348490946081/",
           "fecha": "2026-12-02T17:48:22-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/DgfD1n4lKm4/",
+          "fecha": "2026-12-03T08:49:36-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/CarreterasBo/status/2128602124908896534/video/1",
+          "fecha": "2026-12-03T18:27:48-03:00"
         }
       ],
       "estado": "nuevo",
