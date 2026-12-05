@@ -1,7 +1,99 @@
 {
-  "actualizado": "2026-12-04 17:21",
-  "total": 237,
+  "actualizado": "2026-12-05 03:12",
+  "total": 241,
   "eventos": [
+    {
+      "id": "81dc22a36086",
+      "fecha_publicacion": "2026-12-04T19:17:36-03:00",
+      "fecha_deteccion": "2026-12-05T03:12:26-03:00",
+      "titulo": "Derrumbe mortal en Gaza por las lluvias: «La tienda se nos vino encima y quedé enterrada»",
+      "evento": "Deslizamiento en Los Andes",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Valparaiso",
+      "comuna": "Los Andes",
+      "lat": "-32.833687",
+      "lon": "-70.598161",
+      "fuentes": [
+        {
+          "medio": "Diario de Los Andes",
+          "url": "https://diariodelosandes.com/derrumbe-mortal-en-gaza-por-las-lluvias-la-tienda-se-nos-vino-encima-y-quede-enterrada/derrumbe-mortal-en-gaza-por-las-lluvias-la-tienda-se-nos-vino-encima-y-quede-enterrada/",
+          "fecha": "2026-12-04T19:17:36-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "25095fa6bbb0",
+      "fecha_publicacion": "2026-12-04T14:16:00-03:00",
+      "fecha_deteccion": "2026-12-05T03:12:26-03:00",
+      "titulo": "Este video no corresponde a las inundaciones en Los Ángeles, California: fue generado con Inteligencia Artificial",
+      "evento": "Desborde / inundación en Los Angeles",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Biobio",
+      "comuna": "Los Angeles",
+      "lat": "-37.470745",
+      "lon": "-72.351686",
+      "fuentes": [
+        {
+          "medio": "Fast Check CL",
+          "url": "https://www.fastcheck.cl/2026/12/04/este-video-no-corresponde-a-las-inundaciones-en-los-angeles-california-fue-generado-con-inteligencia-artificial/",
+          "fecha": "2026-12-04T14:16:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "9ec5882d0002",
+      "fecha_publicacion": "2026-12-04T10:22:44-03:00",
+      "fecha_deteccion": "2026-12-05T03:12:26-03:00",
+      "titulo": "🚨 #Activados24Siete | Atendimos un deslizamiento de tierra en la calle Punta Arenas, en Chilibulo, @zonaeloyalfaro. Personal de @ObrasQuito realizó la limpieza y el retiro del material acumulado en la acera y calzada. 🚗 Vía habilitada. #PlanLluvias",
+      "evento": "Deslizamiento en Punta Arenas",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Magallanes",
+      "comuna": "Punta Arenas",
+      "lat": "-53.162569",
+      "lon": "-70.907822",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/coequito/status/2128842441230889162/photo/1",
+          "fecha": "2026-12-04T10:22:44-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "d49884c98b4f",
+      "fecha_publicacion": "2026-12-04T09:59:00-03:00",
+      "fecha_deteccion": "2026-12-05T03:12:26-03:00",
+      "titulo": "Alerta roja por desborde en Alto del Carmen: siete viviendas con daños y 63 personas permanecen aisladas",
+      "evento": "Desborde / inundación en Los Rios",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Los Rios",
+      "comuna": "",
+      "lat": "-39.974275",
+      "lon": "-72.667701",
+      "fuentes": [
+        {
+          "medio": "El Zorro Nortino",
+          "url": "https://www.elzorronortino.cl/actualidad/alerta-roja-por-desborde-en-alto-del-carmen-siete-viviendas-con-danos-y-63-personas-permanecen-aisladas/",
+          "fecha": "2026-12-04T09:59:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "38662defa8ef",
       "fecha_publicacion": "2026-12-04T09:15:04-03:00",
