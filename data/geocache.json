@@ -254,5 +254,9 @@
   "punta arenas chile": {
     "lat": -53.1625688,
     "lon": -70.907822
+  },
+  "puerto montt chile": {
+    "lat": -41.471798,
+    "lon": -72.9395915
   }
 }

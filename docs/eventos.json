@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-05 16:54",
-  "total": 243,
+  "actualizado": "2026-12-06 02:57",
+  "total": 244,
   "eventos": [
+    {
+      "id": "4ee926c95efb",
+      "fecha_publicacion": "2026-12-06T00:11:45-03:00",
+      "fecha_deteccion": "2026-12-06T02:57:47-03:00",
+      "titulo": "🚨 ÚLTIMO MINUTO | BOMBEROS CONCURREN A DERRUMBE EN PUERTO MONTT Una emergencia por derrumbe movilizó a tres carros del Cuerpo de Bomberos de Puerto Montt hasta la intersección de las calles Mac Iver y Barros Arana. De acuerdo con",
+      "evento": "Deslizamiento en Puerto Montt",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Los Lagos",
+      "comuna": "Puerto Montt",
+      "lat": "-41.471798",
+      "lon": "-72.939592",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/Dgl29H3BfF-/",
+          "fecha": "2026-12-06T00:11:45-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "56be642e650b",
       "fecha_publicacion": "2026-12-05T15:30:41-03:00",
