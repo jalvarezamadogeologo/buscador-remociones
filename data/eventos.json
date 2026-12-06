@@ -1,5 +1,5 @@
 {
-  "total": 245,
+  "total": 246,
   "eventos": [
     {
       "id": "a6e9ff2e313b",
@@ -25,6 +25,31 @@
       "confianza": "alta",
       "motivo": "",
       "issue": "224"
+    },
+    {
+      "id": "d604aad99942",
+      "fecha_publicacion": "2026-12-06T10:21:59-03:00",
+      "fecha_deteccion": "2026-12-06T20:57:27-03:00",
+      "titulo": "Buscaba plata yvyguy y casi pierde la vida tras el derrumbe de un pozo ​ 🚨🚒 Un hombre que realizaba excavaciones en busca de plata yvyguy en San Antonio quedó atrapado a siete metros de profundidad, luego de que parte de la estructura del pozo cediera y la tierra sepultara una de sus extremidades. ​ La situación movilizó a bomberos voluntarios de Fernando de la Mora, Capiatá y San Antonio, quienes trabajaron en conjunto para retirar la tierra y liberar al hombre, que finalmente fue rescatado con vida. ​ El episodio pone de manifiesto los riesgos que representan las excavaciones en busca de supuestos tesoros enterrados.",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Valparaiso",
+      "comuna": "San Antonio",
+      "lat": "-33.580861",
+      "lon": "-71.613238",
+      "fuente_1": "Facebook",
+      "url_1": "https://www.facebook.com/PulsoUrbanoSNT/posts/buscaba-plata-yvyguy-y-casi-pierde-la-vida-tras-el-derrumbe-de-un-pozo-un-hombre/1869453634581170/",
+      "fecha_1": "2026-12-06T10:21:59-03:00",
+      "fuente_2": "",
+      "url_2": "",
+      "fecha_2": "",
+      "fuente_3": "",
+      "url_3": "",
+      "fecha_3": "",
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": "",
+      "issue": "225"
     },
     {
       "id": "4ee926c95efb",
