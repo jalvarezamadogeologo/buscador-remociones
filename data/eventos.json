@@ -1,6 +1,31 @@
 {
-  "total": 244,
+  "total": 245,
   "eventos": [
+    {
+      "id": "a6e9ff2e313b",
+      "fecha_publicacion": "2026-12-06T11:24:16-03:00",
+      "fecha_deteccion": "2026-12-06T12:28:22-03:00",
+      "titulo": "Alcaldesa de Las Condes exige mayor celeridad al MOP tras devastador aluvión en San Carlos de Apoquindo",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "Las Condes",
+      "lat": "-33.408455",
+      "lon": "-70.567149",
+      "fuente_1": "Enfoque Digital TV",
+      "url_1": "https://enfoquedigital.cl/alcaldesa-de-las-condes-exige-mayor-celeridad-al-mop-tras-devastador-aluvion-en-san-carlos-de-apoquindo/",
+      "fecha_1": "2026-12-06T11:24:16-03:00",
+      "fuente_2": "",
+      "url_2": "",
+      "fecha_2": "",
+      "fuente_3": "",
+      "url_3": "",
+      "fecha_3": "",
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": "",
+      "issue": "224"
+    },
     {
       "id": "4ee926c95efb",
       "fecha_publicacion": "2026-12-06T00:11:45-03:00",
