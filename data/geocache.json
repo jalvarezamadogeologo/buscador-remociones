@@ -258,5 +258,9 @@
   "puerto montt chile": {
     "lat": -41.471798,
     "lon": -72.9395915
+  },
+  "vallenar chile": {
+    "lat": -28.5750438,
+    "lon": -70.7616398
   }
 }
