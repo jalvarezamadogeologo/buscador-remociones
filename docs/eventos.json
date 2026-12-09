@@ -1,7 +1,119 @@
 {
-  "actualizado": "2026-12-07 22:20",
-  "total": 252,
+  "actualizado": "2026-12-09 00:16",
+  "total": 256,
   "eventos": [
+    {
+      "id": "0ca75fec926f",
+      "fecha_publicacion": "2026-12-08T23:03:02-03:00",
+      "fecha_deteccion": "2026-12-09T00:16:46-03:00",
+      "titulo": "🔴 Tragedia minera en Atacama: trabajador fallece tras derrumbe al interior de mina subterránea Un fatal accidente minero se registró durante la tarde de este martes 8 de diciembre en la Mina Fresia, ubicada en la comuna de Tierra Amarilla, provincia de Co",
+      "evento": "Deslizamiento en Atacama",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Atacama",
+      "comuna": "",
+      "lat": "-24.556303",
+      "lon": "-69.422648",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/DgtdgcCx1KB/",
+          "fecha": "2026-12-08T23:03:02-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "0eafd005fd97",
+      "fecha_publicacion": "2026-12-08T22:13:05-03:00",
+      "fecha_deteccion": "2026-12-09T00:16:46-03:00",
+      "titulo": "🔴 El aumento del caudal del río Huasco provocó un gran socavón en el camino que conecta Vallenar con Alto del Carmen, en la región de Atacama. Según informó el corresponsal de Meganoticias en la zona, Rodrigo Chávez, la emergencia afecta a la Ruta",
+      "evento": "Socavón en Huasco",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Atacama",
+      "comuna": "Huasco",
+      "lat": "-28.465125",
+      "lon": "-71.220795",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dgs-J0rMMVr/",
+          "fecha": "2026-12-08T22:13:05-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "8b3f8f87a850",
+      "fecha_publicacion": "2026-12-08T19:59:00-03:00",
+      "fecha_deteccion": "2026-12-09T00:16:46-03:00",
+      "titulo": "Fatal accidente en faena minera de Copiapó: derrumbe deja una persona fallecida",
+      "evento": "Deslizamiento en Copiapo",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Atacama",
+      "comuna": "Copiapo",
+      "lat": "-27.366468",
+      "lon": "-70.332275",
+      "fuentes": [
+        {
+          "medio": "24horas",
+          "url": "https://www.24horas.cl/regiones/zona-norte/atacama/accidente-minero-copiapo-persona-fallecida-derrumbe-mina-subterranea",
+          "fecha": "2026-12-08T19:59:00-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mM0lFYlFPajItUkxzT1hmeld4VTYzVG5ScV9nOEVwZi1mWDN2ZnA5U0tHeEtnbmtWRVN5QktCNFVNYjJ1Sy0xT1BqNTNNdW5sa1E?oc=5",
+          "fecha": "2026-12-08T20:11:01-03:00"
+        },
+        {
+          "medio": "ADN Radio",
+          "url": "https://www.adnradio.cl/2026/12/08/fatal-accidente-en-faena-minera-de-copiapo-derrumbe-deja-una-persona-fallecida/",
+          "fecha": "2026-12-08T20:22:54-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "6df31ff565d9",
+      "fecha_publicacion": "2026-12-08T12:30:00-03:00",
+      "fecha_deteccion": "2026-12-09T00:16:46-03:00",
+      "titulo": "Accidente minero fatal en Copiapó: trabajador muere tras desprendimiento de rocas en faena subterránea",
+      "evento": "Caída de rocas en Copiapo",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Atacama",
+      "comuna": "Copiapo",
+      "lat": "-27.366468",
+      "lon": "-70.332275",
+      "fuentes": [
+        {
+          "medio": "Radio Agricultura",
+          "url": "https://www.radioagricultura.cl/noticias/nacional/accidente-minero-copiapo-mina-fresia-fallecido_20261208/",
+          "fecha": "2026-12-08T12:30:00-03:00"
+        },
+        {
+          "medio": "Atacama Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSDRmRmpXS1RYdXZ5cktIbmlBOGhQVGFjMGhKOElrdjNheVdRR2JDaVk2dVhwMWFyeUwzRldrVEdIaWhYeW90c2h6NGNFUGxCMWRuSFNqS2lRMWRoc19CRTUzVkQxNVdpMkdma0ZORjJzWll3cDFoY1g1YUp4cHEyRXRNQ1FjWkFyaDlIRXRRemx5VHMzUjRMd0tIV3pHTzVLcmdCSFY1UkxaS3h0U2hSTFBDUnZTMUpud2p5U2p6YWQyMlNpYXMxREk4N0ZhMEY5ZDZmXzNpX1FOQQ?oc=5",
+          "fecha": "2026-12-08T19:58:45-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/biobio/status/2130448158715261045",
+          "fecha": "2026-12-08T20:43:17-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "607d1a0d76e4",
       "fecha_publicacion": "2026-12-07T21:42:26-03:00",
@@ -19,6 +131,11 @@
           "medio": "Medio digital El Zorro Nortino",
           "url": "https://www.elzorronortino.cl/actualidad/socavon-provocado-por-la-crecida-del-rio-genera-preocupacion-en-el-sector-de-imperial-bajo-vallenar/",
           "fecha": "2026-12-07T21:42:26-03:00"
+        },
+        {
+          "medio": "Meganoticias",
+          "url": "https://www.meganoticias.cl/nacional/538217-videos-deshielos-afectan-al-norte-crecidas-rios-provocan-socavon-en-vallenar-y-arrastran-techo-de-casa-en-salamanca-08-12-2026.html",
+          "fecha": "2026-12-08T14:40:00-03:00"
         }
       ],
       "estado": "nuevo",
