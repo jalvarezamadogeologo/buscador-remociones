@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-09 17:00",
-  "total": 260,
+  "actualizado": "2026-12-10 10:10",
+  "total": 262,
   "eventos": [
+    {
+      "id": "21a126de2edf",
+      "fecha_publicacion": "2026-12-10T08:54:45-03:00",
+      "fecha_deteccion": "2026-12-10T10:10:25-03:00",
+      "titulo": "La Junta deberá pagar casi 36.000 € más a un ganadero de toros y cerdos en Salamanca por un aluvión de ataques de lobo",
+      "evento": "Aluvión / flujo de detritos en Salamanca",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Coquimbo",
+      "comuna": "Salamanca",
+      "lat": "-31.780467",
+      "lon": "-70.964990",
+      "fuentes": [
+        {
+          "medio": "El Español",
+          "url": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261210/junta-debera-pagar-eur-ganadero-toros-cerdos-salamanca-aluvion-ataques-lobo/1003744489334_0.html",
+          "fecha": "2026-12-10T08:54:45-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "5823c1aabf57",
+      "fecha_publicacion": "2026-12-09T21:39:41-03:00",
+      "fecha_deteccion": "2026-12-10T10:10:25-03:00",
+      "titulo": "Durmiendo en carpas por miedo a un derrumbe! Diputado Fabián Ossandón (PDG) exige al nuevo Ministro de Vivienda cumplir compromisos con familias de Alto Covadonga en Tocopilla",
+      "evento": "Deslizamiento en Tocopilla",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Antofagasta",
+      "comuna": "Tocopilla",
+      "lat": "-22.088719",
+      "lon": "-70.196066",
+      "fuentes": [
+        {
+          "medio": "G5noticias",
+          "url": "https://g5noticias.cl/2026/12/09/durmiendo-en-carpas-por-miedo-a-un-derrumbe-diputado-fabian-ossandon-pdg-exige-al-nuevo-ministro-de-vivienda-cumplir-compromisos-con-familias-de-alto-covadonga-en-tocopilla/",
+          "fecha": "2026-12-09T21:39:41-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "f66057f83d42",
       "fecha_publicacion": "2026-12-09T15:02:30-03:00",
@@ -42,29 +88,6 @@
           "medio": "La Crónica de Salamanca",
           "url": "https://lacronicadesalamanca.com/703858-trastienda-avalancha-neofranquista-vista/",
           "fecha": "2026-12-09T09:35:34-03:00"
-        }
-      ],
-      "estado": "nuevo",
-      "confianza": "alta",
-      "motivo": ""
-    },
-    {
-      "id": "09d40f9b1f7d",
-      "fecha_publicacion": "2026-12-09T07:38:00-03:00",
-      "fecha_deteccion": "2026-12-09T17:00:29-03:00",
-      "titulo": "Trabajador fallece tras desprendimiento de rocas en Mina Fresia de Atacama, donde otros dos mineros perdieron la vida en 2025",
-      "evento": "Caída de rocas en Atacama",
-      "tipo_evento": "caida_rocas",
-      "tipo_etiqueta": "Caída de rocas",
-      "region": "Atacama",
-      "comuna": "",
-      "lat": "-24.556303",
-      "lon": "-69.422648",
-      "fuentes": [
-        {
-          "medio": "Revista Digital Minera REDIMIN",
-          "url": "https://www.redimin.cl/trabajador-fallece-tras-desprendimiento-de-rocas-en-mina-fresia-de-atacama-donde-otros-dos-mineros-perdieron-la-vida-en-2025",
-          "fecha": "2026-12-09T07:38:00-03:00"
         }
       ],
       "estado": "nuevo",
@@ -128,6 +151,39 @@
       "motivo": ""
     },
     {
+      "id": "09d40f9b1f7d",
+      "fecha_publicacion": "2026-12-08T22:54:00-03:00",
+      "fecha_deteccion": "2026-12-09T17:00:29-03:00",
+      "titulo": "Trabajador fallece tras desprendimiento de rocas en Mina Fresia de Atacama, donde otros dos mineros perdieron la vida en 2025",
+      "evento": "Caída de rocas en Atacama",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Atacama",
+      "comuna": "",
+      "lat": "-24.556303",
+      "lon": "-69.422648",
+      "fuentes": [
+        {
+          "medio": "chilepaisminero.com",
+          "url": "https://chilepaisminero.com/desprendimiento-de-rocas-mata-a-minero-en-mina-fresia/",
+          "fecha": "2026-12-08T22:54:00-03:00"
+        },
+        {
+          "medio": "Revista Digital Minera REDIMIN",
+          "url": "https://www.redimin.cl/trabajador-fallece-tras-desprendimiento-de-rocas-en-mina-fresia-de-atacama-donde-otros-dos-mineros-perdieron-la-vida-en-2025",
+          "fecha": "2026-12-09T07:38:00-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dgv8I0pytK5/",
+          "fecha": "2026-12-09T22:10:02-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
       "id": "0eafd005fd97",
       "fecha_publicacion": "2026-12-08T22:13:05-03:00",
       "fecha_deteccion": "2026-12-09T00:16:46-03:00",
@@ -144,6 +200,11 @@
           "medio": "Instagram",
           "url": "https://www.instagram.com/reel/Dgs-J0rMMVr/",
           "fecha": "2026-12-08T22:13:05-03:00"
+        },
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/TvnRedAtacama/posts/-r%C3%ADo-huasco-aumento-de-caudal-provoca-socav%C3%B3na-ra%C3%ADz-de-los-deshielos-el-aumento-/1704759385010202/",
+          "fecha": "2026-12-09T15:26:26-03:00"
         }
       ],
       "estado": "nuevo",
@@ -450,6 +511,11 @@
           "medio": "Cooperativa",
           "url": "https://www.cooperativa.cl/noticias/pais/region-de-coquimbo/coquimbo-mantiene-alerta-roja-por-crecida-de-rios-debido-a-deshielos/2026-12-05/153041.html",
           "fecha": "2026-12-05T15:30:41-03:00"
+        },
+        {
+          "medio": "BioBioChile on MSN",
+          "url": "https://www.msn.com/es-cl/noticias/other/7-comunas-de-la-regi%C3%B3n-de-coquimbo-se-mantienen-en-alerta-roja-por-desborde/ar-AA2jgOjv",
+          "fecha": "2026-12-10T00:59:32-03:00"
         }
       ],
       "estado": "nuevo",
