@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-10 10:10",
-  "total": 262,
+  "actualizado": "2026-12-11 05:55",
+  "total": 264,
   "eventos": [
+    {
+      "id": "0ab1491453b2",
+      "fecha_publicacion": "2026-12-10T13:48:55-03:00",
+      "fecha_deteccion": "2026-12-11T05:55:35-03:00",
+      "titulo": "Aluvión en Santiago: cómo prepararse para el verano",
+      "evento": "Aluvión / flujo de detritos en Santiago",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "Santiago",
+      "lat": "-33.437700",
+      "lon": "-70.651067",
+      "fuentes": [
+        {
+          "medio": "Santo Tomás en Línea",
+          "url": "https://enlinea.santotomas.cl/actualidad-institucional/aluvion-en-santiago-prevencion-verano/903067/",
+          "fecha": "2026-12-10T13:48:55-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "c01a823b88a7",
+      "fecha_publicacion": "2026-12-10T09:40:00-03:00",
+      "fecha_deteccion": "2026-12-11T05:55:35-03:00",
+      "titulo": "🚧 Un socavón de aproximadamente en Calzada de Camarones, CDMX, continúa sin repararse y afecta la ciclovía y parte de un carril. La situación dificulta el tránsito y representa un riesgo para ciclistas y automovilistas 📹: Iván Aldama (@IvanAldamaF) No te",
+      "evento": "Socavón en Camarones",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Arica y Parinacota",
+      "comuna": "Camarones",
+      "lat": "-18.963372",
+      "lon": "-69.715191",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/adnnoticiasmx/status/2131006012752834983",
+          "fecha": "2026-12-10T09:40:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "21a126de2edf",
       "fecha_publicacion": "2026-12-10T08:54:45-03:00",
@@ -442,6 +488,16 @@
           "medio": "Enfoque Digital TV",
           "url": "https://enfoquedigital.cl/alcaldesa-de-las-condes-exige-mayor-celeridad-al-mop-tras-devastador-aluvion-en-san-carlos-de-apoquindo/",
           "fecha": "2026-12-06T11:24:16-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.cl/instalan-mallas-dinamicas-en-la-quebrada-del-aluvion-de-octubre-en-las-condes/",
+          "fecha": "2026-12-10T11:33:14-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dgx-JayP-7i/",
+          "fecha": "2026-12-10T17:06:41-03:00"
         }
       ],
       "estado": "nuevo",
