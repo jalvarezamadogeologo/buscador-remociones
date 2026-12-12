@@ -1,7 +1,81 @@
 {
-  "actualizado": "2026-12-12 02:11",
-  "total": 265,
+  "actualizado": "2026-12-12 18:37",
+  "total": 268,
   "eventos": [
+    {
+      "id": "908f4775a0c0",
+      "fecha_publicacion": "2026-12-12T18:19:33-03:00",
+      "fecha_deteccion": "2026-12-12T18:37:53-03:00",
+      "titulo": "Remoción en masa en el Cajón del Maipo, granizos en Osorno y 38 mil clientes sin luz: así avanza el sistema frontal en pleno diciembre",
+      "evento": "Deslizamiento en Osorno",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Los Lagos",
+      "comuna": "Osorno",
+      "lat": "-40.573695",
+      "lon": "-73.135809",
+      "fuentes": [
+        {
+          "medio": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/12/remocion-en-masa-en-el-cajon-del-maipo-granizos-en-osorno-y-38-mil-clientes-sin-luz-asi-avanza-el-sistema-frontal-en-pleno-diciembre/",
+          "fecha": "2026-12-12T18:19:33-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "e233825be636",
+      "fecha_publicacion": "2026-12-12T14:20:24-03:00",
+      "fecha_deteccion": "2026-12-12T18:37:53-03:00",
+      "titulo": "#Opinión | ✍️ Santiago Bedoya: Revolucionarios de socavón 📌 Lee la columna aquí 👇🏻 https://t.co/KpGySSTPxX",
+      "evento": "Socavón en Santiago",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Metropolitana",
+      "comuna": "Santiago",
+      "lat": "-33.437700",
+      "lon": "-70.651067",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/peru21noticias/status/2131801355589132369",
+          "fecha": "2026-12-12T14:20:24-03:00"
+        },
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/peru21/posts/opini%C3%B3n-santiago-bedoya-revolucionarios-de-socav%C3%B3n-lee-la-columna-aqu%C3%AD/1623069426514644/",
+          "fecha": "2026-12-12T14:20:25-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "dc706050b058",
+      "fecha_publicacion": "2026-12-12T10:20:36-03:00",
+      "fecha_deteccion": "2026-12-12T18:37:53-03:00",
+      "titulo": "Habilitan tránsito en la Avenida del Mar tras 5 meses de trabajos en socavón originado por sistema frontal",
+      "evento": "Socavón en La Serena",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Coquimbo",
+      "comuna": "La Serena",
+      "lat": "-29.902705",
+      "lon": "-71.251958",
+      "fuentes": [
+        {
+          "medio": "La Serena Online",
+          "url": "https://laserenaonline.cl/2026/12/12/habilitan-transito-en-la-avenida-del-mar-tras-5-meses-de-trabajos-en-socavon-originado-por-sistema-frontal/",
+          "fecha": "2026-12-12T10:20:36-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "4dfca6522535",
       "fecha_publicacion": "2026-12-11T14:01:02-03:00",
@@ -157,6 +231,11 @@
           "medio": "La Crónica de Salamanca",
           "url": "https://lacronicadesalamanca.com/703858-trastienda-avalancha-neofranquista-vista/",
           "fecha": "2026-12-09T09:35:34-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/telemadrid/status/2131689623659454808",
+          "fecha": "2026-12-12T06:56:25-03:00"
         }
       ],
       "estado": "nuevo",
