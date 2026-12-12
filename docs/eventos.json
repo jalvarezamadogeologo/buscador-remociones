@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-11 05:55",
-  "total": 264,
+  "actualizado": "2026-12-12 02:11",
+  "total": 265,
   "eventos": [
+    {
+      "id": "4dfca6522535",
+      "fecha_publicacion": "2026-12-11T14:01:02-03:00",
+      "fecha_deteccion": "2026-12-12T02:11:26-03:00",
+      "titulo": "UC probó datos geoespaciales europeos para analizar aluvión de Las Condes",
+      "evento": "Aluvión / flujo de detritos en Las Condes",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "Las Condes",
+      "lat": "-33.408455",
+      "lon": "-70.567149",
+      "fuentes": [
+        {
+          "medio": "Cooperativa Ciencia",
+          "url": "https://www.cooperativaciencia.cl/ciencia/2026/12/11/uc-probo-datos-geoespaciales-europeos-para-analizar-aluvion-de-las-condes/",
+          "fecha": "2026-12-11T14:01:02-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "0ab1491453b2",
       "fecha_publicacion": "2026-12-10T13:48:55-03:00",
