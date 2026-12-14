@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-12 18:37",
-  "total": 268,
+  "actualizado": "2026-12-14 00:19",
+  "total": 269,
   "eventos": [
+    {
+      "id": "7b373b73026f",
+      "fecha_publicacion": "2026-12-13T18:39:52-03:00",
+      "fecha_deteccion": "2026-12-14T00:19:58-03:00",
+      "titulo": "Inician obras de emergencia en el colector Padre Mayoral de Concepción tras socavón por sistema frontal",
+      "evento": "Socavón en Concepcion",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Biobio",
+      "comuna": "Concepcion",
+      "lat": "-36.827070",
+      "lon": "-73.050206",
+      "fuentes": [
+        {
+          "medio": "SoyChile.cl",
+          "url": "https://soychile.cl/concepcion/sociedad/2026/12/13/976054/obras-colector-padre-mayoral-concepcion.html",
+          "fecha": "2026-12-13T18:39:52-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "908f4775a0c0",
       "fecha_publicacion": "2026-12-12T18:19:33-03:00",
@@ -70,6 +93,11 @@
           "medio": "La Serena Online",
           "url": "https://laserenaonline.cl/2026/12/12/habilitan-transito-en-la-avenida-del-mar-tras-5-meses-de-trabajos-en-socavon-originado-por-sistema-frontal/",
           "fecha": "2026-12-12T10:20:36-03:00"
+        },
+        {
+          "medio": "Diario El Día",
+          "url": "https://www.diarioeldia.cl/articulo/socavon-en-san-ramon-responsabilidades-cruzadas-y-un-peligro-que-sigue-latente-ch-5d3719cd1d579811",
+          "fecha": "2026-12-12T12:42:00-03:00"
         },
         {
           "medio": "El Observatodo",
