@@ -1,7 +1,35 @@
 {
-  "actualizado": "2026-12-14 00:19",
-  "total": 269,
+  "actualizado": "2026-12-14 21:39",
+  "total": 270,
   "eventos": [
+    {
+      "id": "01aff7969557",
+      "fecha_publicacion": "2026-12-14T09:29:48-03:00",
+      "fecha_deteccion": "2026-12-14T21:39:19-03:00",
+      "titulo": "Desprendimiento en el cerro Catedral corta el camino hacia las Termas de Colina",
+      "evento": "Caída de rocas en Colina",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Metropolitana",
+      "comuna": "Colina",
+      "lat": "-33.202472",
+      "lon": "-70.674915",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dg7dIG8ioIQ/",
+          "fecha": "2026-12-14T09:29:48-03:00"
+        },
+        {
+          "medio": "Puente Alto Al Día",
+          "url": "https://puentealtoaldia.com/desprendimiento-en-el-cerro-catedral-corta-el-camino-hacia-las-termas-de-colina/",
+          "fecha": "2026-12-14T16:19:05-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "7b373b73026f",
       "fecha_publicacion": "2026-12-13T18:39:52-03:00",
@@ -19,6 +47,11 @@
           "medio": "SoyChile.cl",
           "url": "https://soychile.cl/concepcion/sociedad/2026/12/13/976054/obras-colector-padre-mayoral-concepcion.html",
           "fecha": "2026-12-13T18:39:52-03:00"
+        },
+        {
+          "medio": "Canal 9 Bío Bío Televisión",
+          "url": "https://www.canal9.cl/episodios/2026/12/14/reparar-el-colector-padre-mayoral-danado-por-un-socavon-en-concepcion-costara-mas-de-1-000-millones",
+          "fecha": "2026-12-14T07:56:23-03:00"
         }
       ],
       "estado": "nuevo",
