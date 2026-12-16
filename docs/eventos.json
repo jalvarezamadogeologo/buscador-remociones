@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-12-14 21:39",
-  "total": 270,
+  "actualizado": "2026-12-15 22:56",
+  "total": 272,
   "eventos": [
+    {
+      "id": "c6c4468f4aaf",
+      "fecha_publicacion": "2026-12-15T17:38:40-03:00",
+      "fecha_deteccion": "2026-12-15T22:56:21-03:00",
+      "titulo": "El colegio que acoge a niños con necesidades especiales en El Arrayán que no logró sobrevivir al aluvión",
+      "evento": "Aluvión / flujo de detritos en Chile",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "- CIPER Chile",
+          "url": "https://www.ciperchile.cl/2026/12/15/el-colegio-que-acoge-a-ninos-con-necesidades-especiales-en-el-arrayan-que-no-logro-sobrevivir-al-aluvion/",
+          "fecha": "2026-12-15T17:38:40-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "b0602fed221c",
+      "fecha_publicacion": "2026-12-15T10:12:25-03:00",
+      "fecha_deteccion": "2026-12-15T22:56:21-03:00",
+      "titulo": "#ArribaHoy | El Puerto Antiguo de Concepción se encuentra con peligro de derrumbe En el sitio funciona un albergue y las personas serán reubicadas en otro lugar. 🎙️Informa @legnarrow, corresponsal. @SomosGEN #Universo970AM",
+      "evento": "Deslizamiento en Concepcion",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Biobio",
+      "comuna": "Concepcion",
+      "lat": "-36.827070",
+      "lon": "-73.050206",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/Universo970py/status/2132826112636190843/video/1",
+          "fecha": "2026-12-15T10:12:25-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dg-onVvqm1b/",
+          "fecha": "2026-12-15T15:08:01-03:00"
+        },
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/concepcionaldiapy/posts/ahora-cierran-ruta-concepci%C3%B3nvallem%C3%AD-ante-peligro-de-derrumbe-del-puente-tagatiy/1647738894052845/",
+          "fecha": "2026-12-15T17:16:37-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "01aff7969557",
       "fecha_publicacion": "2026-12-14T09:29:48-03:00",
@@ -52,6 +108,11 @@
           "medio": "Canal 9 Bío Bío Televisión",
           "url": "https://www.canal9.cl/episodios/2026/12/14/reparar-el-colector-padre-mayoral-danado-por-un-socavon-en-concepcion-costara-mas-de-1-000-millones",
           "fecha": "2026-12-14T07:56:23-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/Dg95v6IvJLk/",
+          "fecha": "2026-12-15T08:17:48-03:00"
         }
       ],
       "estado": "nuevo",
