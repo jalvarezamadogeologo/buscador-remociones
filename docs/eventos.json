@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-16 13:44",
-  "total": 273,
+  "actualizado": "2026-12-16 20:46",
+  "total": 276,
   "eventos": [
+    {
+      "id": "f0b86630d285",
+      "fecha_publicacion": "2026-12-16T17:12:17-03:00",
+      "fecha_deteccion": "2026-12-16T20:46:40-03:00",
+      "titulo": "Han transcurrido 11 días desde el aluvión que golpeó al cantón San Vicente y dos personas continúan desaparecidas. Santiago Haro, coordinador zonal de Gestión de Riesgos, informó este miércoles 16 de diciembre de 2026 que se mantienen las labores d",
+      "evento": "Aluvión / flujo de detritos en Santiago",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Metropolitana",
+      "comuna": "Santiago",
+      "lat": "-33.437700",
+      "lon": "-70.651067",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/DhBbqTTAAK2/",
+          "fecha": "2026-12-16T17:12:17-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "8e0a40241806",
+      "fecha_publicacion": "2026-12-16T17:02:00-03:00",
+      "fecha_deteccion": "2026-12-16T20:46:40-03:00",
+      "titulo": "A los 15 minutos la situación se vuelve crítica: por qué, en una avalancha, los primeros minutos son decisivos",
+      "evento": "Alud / avalancha en Chile",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "Meteored Chile",
+          "url": "https://www.meteored.cl/noticias/actualidad/a-los-15-minutos-la-situacion-se-vuelve-critica-por-que-en-una-avalancha-los-primeros-minutos-son-decisivos.html",
+          "fecha": "2026-12-16T17:02:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "a1b66f69936e",
       "fecha_publicacion": "2026-12-16T12:29:54-03:00",
@@ -19,6 +65,29 @@
           "medio": "Facebook",
           "url": "https://www.facebook.com/eltiempodigitaltv/videos/quevedo-el-ing-byron-bermeo-brinda-las-primeras-versiones-sobre-el-socav%C3%B3n-que-s/2311245449607701/",
           "fecha": "2026-12-16T12:29:54-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "311d70ffd21a",
+      "fecha_publicacion": "2026-12-16T11:18:21-03:00",
+      "fecha_deteccion": "2026-12-16T20:46:40-03:00",
+      "titulo": "María de los Ángeles Barbón, arquitecta municipal de Castrillón, afrontó el derrumbe del paseo de Salinas y el desalojo del Ayuntamiento. También logró cambiar por completo el trazado de la autopista y proteger el entorno del castillo de Gauzón. ℹ️ Puedes leer toda la información en el primer comentario.",
+      "evento": "Deslizamiento en Los Angeles",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Biobio",
+      "comuna": "Los Angeles",
+      "lat": "-37.470745",
+      "lon": "-72.351686",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/nuevaespana/posts/mar%C3%ADa-de-los-%C3%A1ngeles-barb%C3%B3n-arquitecta-municipal-de-castrill%C3%B3n-afront%C3%B3-el-derrum/1690327519802810/",
+          "fecha": "2026-12-16T11:18:21-03:00"
         }
       ],
       "estado": "nuevo",
