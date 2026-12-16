@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-15 22:56",
-  "total": 272,
+  "actualizado": "2026-12-16 13:44",
+  "total": 273,
   "eventos": [
+    {
+      "id": "a1b66f69936e",
+      "fecha_publicacion": "2026-12-16T12:29:54-03:00",
+      "fecha_deteccion": "2026-12-16T13:44:03-03:00",
+      "titulo": "El Tiempo Digital Tv. . #Quevedo El Ing. Byron Bermeo brinda las primeras versiones sobre el socavón que se generó en el Malecón del Río #Los_Ríos #emergencianatural #ElTiempoDigitalTV",
+      "evento": "Socavón en Los Rios",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Los Rios",
+      "comuna": "",
+      "lat": "-39.974275",
+      "lon": "-72.667701",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/eltiempodigitaltv/videos/quevedo-el-ing-byron-bermeo-brinda-las-primeras-versiones-sobre-el-socav%C3%B3n-que-s/2311245449607701/",
+          "fecha": "2026-12-16T12:29:54-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "c6c4468f4aaf",
       "fecha_publicacion": "2026-12-15T17:38:40-03:00",
