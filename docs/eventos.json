@@ -1,7 +1,58 @@
 {
-  "actualizado": "2026-12-16 20:46",
-  "total": 276,
+  "actualizado": "2026-12-17 18:48",
+  "total": 278,
   "eventos": [
+    {
+      "id": "c60c28bc53be",
+      "fecha_publicacion": "2026-12-17T15:09:46-03:00",
+      "fecha_deteccion": "2026-12-17T18:48:56-03:00",
+      "titulo": "Al menos 13 personas fallecieron, 10 resultaron heridas y cuatro permanecen desaparecidas tras un deslizamiento de lodo y rocas registrado la noche del miércoles 16 de diciembre en el distrito de Ascensión, región de Huancavelica, en los Andes centrales",
+      "evento": "Aluvión / flujo de detritos en Los Andes",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Valparaiso",
+      "comuna": "Los Andes",
+      "lat": "-32.833687",
+      "lon": "-70.598161",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/DhDyfbYiG20/",
+          "fecha": "2026-12-17T15:09:46-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "a9391c0005b9",
+      "fecha_publicacion": "2026-12-17T01:14:00-03:00",
+      "fecha_deteccion": "2026-12-17T18:48:56-03:00",
+      "titulo": "13 muertos por un deslizamiento de tierra en los Andes peruanos",
+      "evento": "Deslizamiento en Los Andes",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Valparaiso",
+      "comuna": "Los Andes",
+      "lat": "-32.833687",
+      "lon": "-70.598161",
+      "fuentes": [
+        {
+          "medio": "El Litoral",
+          "url": "https://www.ellitoral.com/internacionales/huancavelica-ascension-deslizamiento-cerroaparinacu-indeci-peru-keikofujimori-andes_0_ycGdMewnrX.html",
+          "fecha": "2026-12-17T01:14:00-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/Launionam/status/2133630813308866858",
+          "fecha": "2026-12-17T15:30:01-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "f0b86630d285",
       "fecha_publicacion": "2026-12-16T17:12:17-03:00",
