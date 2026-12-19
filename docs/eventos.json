@@ -1,7 +1,99 @@
 {
-  "actualizado": "2026-12-17 18:48",
-  "total": 278,
+  "actualizado": "2026-12-19 00:58",
+  "total": 282,
   "eventos": [
+    {
+      "id": "2c2e1dc32632",
+      "fecha_publicacion": "2026-12-18T08:43:13-03:00",
+      "fecha_deteccion": "2026-12-19T00:58:37-03:00",
+      "titulo": "Aluvión en Perú deja 19 muertos y 13 desaparecidos",
+      "evento": "Aluvión / flujo de detritos en Chile",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "Epicentro Chile",
+          "url": "https://www.epicentrochile.com/2026/12/18/aluvion-en-peru-deja-19-muertos-y-13-desaparecidos/",
+          "fecha": "2026-12-18T08:43:13-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "aaec9bd810a9",
+      "fecha_publicacion": "2026-12-18T08:31:23-03:00",
+      "fecha_deteccion": "2026-12-19T00:58:37-03:00",
+      "titulo": "Evacúan a más de 150 familias por enorme socavón en Arauco y declanque Alerta Roja",
+      "evento": "Socavón en Arauco",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Biobio",
+      "comuna": "Arauco",
+      "lat": "-37.246248",
+      "lon": "-73.317640",
+      "fuentes": [
+        {
+          "medio": "Enfoque Digital TV",
+          "url": "https://enfoquedigital.cl/evacuan-a-mas-de-150-familias-por-enorme-socavon-en-arauco-y-declanque-alerta-roja/",
+          "fecha": "2026-12-18T08:31:23-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "e41f8790adb5",
+      "fecha_publicacion": "2026-12-18T07:41:15-03:00",
+      "fecha_deteccion": "2026-12-19T00:58:37-03:00",
+      "titulo": "Clínica UC Christus de San Carlos de Apoquindo sigue cerrada tras aluvión y sin fecha de reapertura",
+      "evento": "Aluvión / flujo de detritos en San Carlos",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Nuble",
+      "comuna": "San Carlos",
+      "lat": "-36.379228",
+      "lon": "-72.017953",
+      "fuentes": [
+        {
+          "medio": "Enfoque Digital TV",
+          "url": "https://enfoquedigital.cl/clinica-uc-christus-de-san-carlos-de-apoquindo-sigue-cerrada-tras-aluvion-y-sin-fecha-de-reapertura/",
+          "fecha": "2026-12-18T07:41:15-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "01bd7747f0b3",
+      "fecha_publicacion": "2026-12-18T07:00:25-03:00",
+      "fecha_deteccion": "2026-12-19T00:58:37-03:00",
+      "titulo": "Sobre Brunner y las causas del derrumbe de las llamadas izquierdas democráticas",
+      "evento": "Deslizamiento en Chile",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "La Izquierda Diario Chile",
+          "url": "https://www.laizquierdadiario.cl/Sobre-Brunner-y-las-causas-del-derrumbe-de-las-llamadas-izquierdas-democraticas",
+          "fecha": "2026-12-18T07:00:25-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "c60c28bc53be",
       "fecha_publicacion": "2026-12-17T15:09:46-03:00",
@@ -24,6 +116,11 @@
           "medio": "Euronews on MSN",
           "url": "https://www.msn.com/es-cl/noticias/other/al-menos-19-muertos-y-13-desaparecidos-por-un-deslizamiento-de-barro-en-los-andes-peruanos/ar-AA2jRecp",
           "fecha": "2026-12-17T23:00:40-03:00"
+        },
+        {
+          "medio": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/19-muertos-13-desaparecidos-deslizamiento-100040651.html",
+          "fecha": "2026-12-18T07:00:40-03:00"
         }
       ],
       "estado": "nuevo",
