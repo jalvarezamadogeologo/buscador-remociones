@@ -1,7 +1,76 @@
 {
-  "actualizado": "2026-12-22 10:32",
-  "total": 287,
+  "actualizado": "2026-12-22 19:45",
+  "total": 290,
   "eventos": [
+    {
+      "id": "e23916143cbc",
+      "fecha_publicacion": "2026-12-22T14:57:32-03:00",
+      "fecha_deteccion": "2026-12-22T19:45:47-03:00",
+      "titulo": "Familia afectada por socavón en Pejerrey denuncia al alcalde Meza",
+      "evento": "Socavón en Linares",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Maule",
+      "comuna": "Linares",
+      "lat": "-35.845290",
+      "lon": "-71.597717",
+      "fuentes": [
+        {
+          "medio": "Linares en Línea",
+          "url": "https://www.linaresenlinea.cl/2026/12/22/familia-afectada-por-socavon-en-pejerrey-denuncia-que-alcalde-meza-no-ha-cumplido-compromiso-de-pagar-27-millones/",
+          "fecha": "2026-12-22T14:57:32-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "b62b2af6d0e8",
+      "fecha_publicacion": "2026-12-22T14:54:42-03:00",
+      "fecha_deteccion": "2026-12-22T19:45:47-03:00",
+      "titulo": "#RKC | Trancaderas en el Sillar, un derrumbe retrasa y genera trancadera en la carretera Cochabamba- Santa Cruz.",
+      "evento": "Deslizamiento en Santa Cruz",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "O'Higgins",
+      "comuna": "Santa Cruz",
+      "lat": "-34.640324",
+      "lon": "-71.366130",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/brujuladigitalbolivia/posts/en-la-carretera-cochabamba-santa-cruz-a-dos-horas-de-villa-tunari-camiones-flota/1819892923476503/",
+          "fecha": "2026-12-22T14:54:42-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "746be5bffe09",
+      "fecha_publicacion": "2026-12-22T11:32:00-03:00",
+      "fecha_deteccion": "2026-12-22T19:45:47-03:00",
+      "titulo": "Despejan derrumbe en sector Piedra El Gato: Ruta 7 queda habilitada con precaución",
+      "evento": "Deslizamiento en Aysen",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Aysen",
+      "comuna": "",
+      "lat": "-46.143463",
+      "lon": "-74.212832",
+      "fuentes": [
+        {
+          "medio": "Diario Regional Aysén",
+          "url": "https://www.diarioregionalaysen.cl/noticia/emergencias/2026/12/deslizamiento-de-material-mantiene-interrumpido-el-transito-hacia-el-sector-piedra-el-gato",
+          "fecha": "2026-12-22T11:32:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "246c38624a75",
       "fecha_publicacion": "2026-12-21T21:24:22-03:00",
@@ -162,6 +231,11 @@
           "medio": "Enfoque Digital TV",
           "url": "https://enfoquedigital.cl/evacuan-a-mas-de-150-familias-por-enorme-socavon-en-arauco-y-declanque-alerta-roja/",
           "fecha": "2026-12-18T08:31:23-03:00"
+        },
+        {
+          "medio": "Sabes.cl",
+          "url": "https://sabes.cl/2026/12/22/gobierno-regional-del-biobio-aprueba-mas-de-277-millones-en-ayudas-tempranas-para-enfrentar-emergencia-por-socavon-en-arauco/",
+          "fecha": "2026-12-22T18:23:55-03:00"
         }
       ],
       "estado": "nuevo",
