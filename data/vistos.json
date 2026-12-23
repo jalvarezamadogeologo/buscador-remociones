@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T10:09:52-03:00",
-  "total": 939,
+  "actualizado": "2026-12-23T19:36:59-03:00",
+  "total": 949,
   "claves": {
     "d7b69219688b": {
       "titulo": "Avalancha en Los Andes chilenos causa al menos tres fallecidos en centro de esquí El Portillo",
@@ -4696,6 +4696,56 @@
       "titulo": "🔵#GrupoFides | #ANF #Sociedad Tránsito de Cochabamba reporta derrumbe en el sector de San Jacinto en la carretera nueva a Santa Cruz. La Administradora Boliviana de Carreteras (ABC) desplegó maquinaría para despejar la vía y garantizar la transitab",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CWWx0TXg3bmY5M0Mzb3RZWmRLQkhldDFtVTB1cGR1MjhKRm1tZnRQS2hGYUQxaU1LMDJCSlpidUQzYmszUnJaN1hGSEZ5Y0JwYkt1WXNCNzltc3RvS1U2Y19aSkJnRjNxUHZtMGh0RQ?oc=5",
       "fecha": "2026-12-23T10:09:52-03:00"
+    },
+    "ec3d2fcad08d": {
+      "titulo": "Lluvias en Tocopilla provocan desprendimiento de material en Ruta 1 y filtraciones en hospital",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOXlOenVOWWlYUHoxXzJZNTJoR3J1aFZrNUVuR0ItTURvUG05eE91ODVmZEdjTGY2cjFCa05yWXVoSmdVOE5DUHRuVmswb1ZYWC1hSHJkN2FsUHNUeW1RRXJqdjY2bUt3dE5TSnJFcVRyVmtrcWtQaC1rQllLTzNqSUVlXzg1aEw2SWdMNGp0OEhmQ3lGMVBnclRuZ0tVOENDdm5jUmxDeEJZVHRyVnNaMmttZTZLZTZIbTBv?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "9cb705e43cce": {
+      "titulo": "Aumenta a 54 el número de muertos y a 60 los desaparecidos por alud en los Andes peruanos",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWXNoZkJSdy03bE11N1JCemFjT2R0TkxfRHVXNWJRMnJLcFRfQ2RsNDZ0ZWRqZXFSUUNXT3QtR2RzaFJiSXBNU0w1cVc1aGxnSTNxak53azhzS0pTb3lqblNNaGFHME1lQkZEUkpKUGhTSVRTRmlvRnNSbEYwY1ZTU25wN0ZhSk5YZF96aXFOTDgzelEwSzJ1Y0dUQ3puU1h5VE02NW1hNVdzcUZLTndqX0VrTWRUTFNCamVHNS1iSGh2djhtUmRhQTc5b9IB0AFBVV95cUxNNGVGR3R6TDlSSFEtME1NOEx2eE5SeUlJN3g5TzV6cWdNd3pHOUlDYWd0UkxGZk5uNWd6LVJPQUZlTnlNenJHSDJZamJsam4wMVlHR3o1YXBDSjQwRUp6V1k1WkRSTkU5N0dfSWVNb1VFd3p0ekM3emUtcnhkdndpQ1BicGRDN082aG1uYnNVNUstQzc1SGFCMHZneXhlYW9Rb003UVdGYVEwdy12cDJtenhpbmxqT3ZHS0VMblVpQVB5SVQyQW1FWDh0cmtpcXJJ?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "d2924d79bea2": {
+      "titulo": "Se eleva a 34 el número de muertos por un alud en una carretera de los Andes peruanos",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWl5NlpwVW5ZYU9UbzJIMmw5RzRFalNsdF9FVS11NlpvMmNGRVNHZTJ0ZmRpSk1KQlMxbGx3a3Y5YVppSGNuZDRMalg4NVh5eDhrMTNhakRXeXozNkdYQkNNVXNiVVEya3ZPSzhac1dHc0xoRmVlSGdFNmtSMkFsUGRBY1JrTEdyRkpBcGYxNFJ1QmhVeWVnU1BVbDFyeEhSa1dYVDNqMG03UGpEVXRITFhVZkVEcnZKa0VrVEJnNTVMb3VyQllOTzlfM29kbXlWQkVxLW56QUN6SkcySGhjdnRMT0ZQTkJmdEpIcFRMWWpiUHpqY1NFRFVYQXdHc1JuNXhr0gGDAkFVX3lxTFBNaXk2WnBVbllhT1RvMkgybDlHNEVqU2x0X0VVLXU2Wm8yY0ZFU0dlMnRmZGlKTUpCUzFsbHdrdjlhWmlIY25kNExqWDg1WHl4OGsxM2FqRFd5ejM2R1hCQ01Vc2JVUTJrdk9LOFpzV0dzTGhGZWVIZ0U2a1IyQWxQZEFjUmtMR3JGSkFwZjE0UnVCaFV5ZWdTUFVsMXJ4SFJrV1hUM2owbTdQakRVdEhMWFVmRURydkprRWtUQmc1NUxvdXJCWU5POV8zb2RteVZCRXEtbnpBQ3pKRzJIaGN2dExPRlBOQmZ0SkhwVExZamJQempjU0VEVVhBd0dzUm41eGs?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "f0f4334427be": {
+      "titulo": "Se eleva a 34 el número de muertos por un alud sobre una carretera de los Andes peruanos",
+      "url": "https://noticiassin.com/mundo/2026/12/23/alud-en-puno-deja-34-muertos-en-una-carretera-de-los-andes-peruanos-2195045/",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "a13f5151c202": {
+      "titulo": "Eventual desborde del tranque Pérez Caldera: La nueva preocupación del Gobierno ante crisis de Anglo",
+      "url": "https://www.emol.com/noticias/Nacional/2026/12/23/1220792/derrames-tranque-perez-caldera-mapocho.html",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "7cabbe6a8d37": {
+      "titulo": "⚠️¡Precaución! Desprendimiento de carga en km 234,8 (dirección al sur) sector Enlace San Rafael, tránsito habilitado por Ruta 5 sur. personal de la Concesionaria en el lugar. #Ruta5Sur @RedMaule @RNE_Maule_ @EnLineaMaule @infobiobio @Informa",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02YnA3dWNwdDN0dVlCMUJfNGRhSzV0bUFTa0hXYi1zUk5NTHVjdm9GM2wwOFlyT2V6SU83WXNyeE0zZl9pbjl5X2ItVl9yZ0YyS3h6WW5nQl9WY213Xzh5aWExQQ?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "a932eac85a1e": {
+      "titulo": "#AlertaTL | Lluvias en Tocopilla provocan desprendimiento de material en Ruta 1 y filtraciones en hospital El evento registrado durante la madrugada dejó 7,6 milímetros de agua caída y activó la quebrada del Limón, sin reportes de viviendas afectadas ni per",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VUHh5Qnlsd1RGSlR0RVlnV1J4WjM2WFJWVVV3aEdLVFRKQnU4Rk1JanA2WkJHUGlVazZJWFRJUlJ2VkJOYzlLcUk4ZXVlbmRZQWg0eEJ0TnJuQWpQLUNCVHFGZ3g2UUdPQnR0ZGVmUQ?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "9af5f5ed6902": {
+      "titulo": "Una fuerte lluvia provocó un deslizamiento de tierra en la parroquia Nicolás Infante Díaz, en Quevedo (Los Ríos), afectando a cuatro viviendas, cobrando la vida de un adulto mayor dedicado al reciclaje y dejando dos personas heridas. Vecinos excavaron du",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yZ1JVVnhYUUJ5R1lLdzhTOXJScmFuTXV2MGZhNmE2UHFLdVNfSkVhRm1rVVY1ZURKWWxLNlFUeVdHTmFTUGpubnBPVDBJR3R2Nlo0Snhn?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "914c8db0f22f": {
+      "titulo": "🚨 Dos niñas de uno y tres años fallecieron por el derrumbe de una pared durante las lluvias en el caserío Santa Cruz, en Piura. 📢 Dos hermanas de uno y tres años murieron en el caserío Santa Cruz, en el distrito de La Unión, en el Bajo Piura, cuando dos pa",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EbEJ5YmkyVUFjV3ozdXlqTnNwbmhKNVpucXhSbVJCVWZpT3UtWDV5TzFRd3Q2OWhjTmNxbkNtSjYyU3BtNm9ObWVGYnRISXhVWUFvX1Z3?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
+    },
+    "48d6c03730b4": {
+      "titulo": "🔴Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos la noche de este lunes, según informó un funcionario del gobierno. Se están realizando labores de rescate en la región de Puno, en el sureste del país, ya que varias personas siguen desaparecidas y se cree que algunas están atrapadas entre el lodo y las rocas.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVHpoNU1WcUREYy1RUGlBNEUzaHNybVZVenBzOXVnNnh0UWRISjRoTjhNcHdsMEdzQUcyS0xENlRURVZmRXFrQl9HU1YzdDNfM2pSVFRXdlFQM0VXQnRjRG1laTdPTGtyTEUwQXNkUVBQU2Nxd3RYRmFxT0p1STM3N2JfNmVabV93T2p1ckxyV0VteUs2WEcxQm10NXJrclJYblotSV9tVXhhOFEzYXhHVUp0RVRaSzNhOVJIUUtGVmNqazRMYUdUUjlzRnlmSzFQRUNHMlp3bFRlMkNoekNseElB?oc=5",
+      "fecha": "2026-12-23T19:36:59-03:00"
     }
   }
 }
