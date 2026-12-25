@@ -1,7 +1,127 @@
 {
-  "actualizado": "2026-12-24 19:31",
-  "total": 300,
+  "actualizado": "2026-12-25 19:30",
+  "total": 305,
   "eventos": [
+    {
+      "id": "9b68304b0697",
+      "fecha_publicacion": "2026-12-25T18:50:27-03:00",
+      "fecha_deteccion": "2026-12-25T19:30:15-03:00",
+      "titulo": "Ruta 41 permanece cerrada a la altura del kilómetro 136,5 por socavón provocado por desborde del río Turbio. La emergencia se generó por el incremento de deshielos en la cordillera, lo que provocó la crecida del cauce y dejó inhabilitado un tramo de la vía internacional antes del Complejo Fronterizo de Agua Negra. El Delegado Presidencial Regional, Víctor Pino, llamó a la comunidad a no subir al sector mientras equipos de Carabineros y vialidad resguardan la zona. Lee la nota completa en el sitio web de Diario El Día. #ElDíaInforma #Coquimbo #Transporte https://www.diarioeldia.cl/articulo/ruta-41-permanece-cerrada-en-el-kilometro-136-5-por-socavon-ch-1b29fb8c150271a0",
+      "evento": "Desborde / inundación en Coquimbo",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Coquimbo",
+      "comuna": "Coquimbo",
+      "lat": "-30.754665",
+      "lon": "-70.900554",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/diarioeldiacl/posts/ruta-41-permanece-cerrada-a-la-altura-del-kil%C3%B3metro-1365-por-socav%C3%B3n-provocado-p/1667703942062282/",
+          "fecha": "2026-12-25T18:50:27-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "6c64e4d81d9b",
+      "fecha_publicacion": "2026-12-25T18:49:35-03:00",
+      "fecha_deteccion": "2026-12-25T19:30:15-03:00",
+      "titulo": "Alud en Perú deja 73 fallecidos y mantiene a 60 personas desaparecidas en Puno",
+      "evento": "Alud / avalancha en Chile",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "Epicentro Chile",
+          "url": "https://www.epicentrochile.com/2026/12/25/alud-en-peru-deja-73-fallecidos-y-mantiene-a-60-personas-desaparecidas-en-puno/",
+          "fecha": "2026-12-25T18:49:35-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "a3922f7dcbe4",
+      "fecha_publicacion": "2026-12-25T13:10:06-03:00",
+      "fecha_deteccion": "2026-12-25T19:30:15-03:00",
+      "titulo": "El Diario de Antofagasta. . 🔴 #Tocopilla | Emergencia en plena Navidad: aluvión obliga a evacuar a cerca de 250 personas y provoca corte de la Ruta 1 en Tocopilla. Las lluvias en la parte alta de la cuenca provocaron la activación de la Quebrada El Limón durante la madrugada de este 25 de diciembre. Se activó una alerta SAE para las poblaciones Pacífico Norte y Tres Marías durante la madrugada. Se espera que en la jornada las autoridades coordinan los trabajos de despeje de la carretera. 📲 Más información en DiarioAntofagasta.cl #Tocopilla #Antofagasta #Emergencia #Aluvión #NoticiasDeVerdad",
+      "evento": "Aluvión / flujo de detritos en Antofagasta",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Antofagasta",
+      "comuna": "Antofagasta",
+      "lat": "-23.646374",
+      "lon": "-70.398003",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/diarioantofagasta/videos/aluvi%C3%B3n-obliga-a-evacuar-a-cerca-de-250-personas-y-provoca-corte-de-la-ruta-1-en/973363545861264/",
+          "fecha": "2026-12-25T13:10:06-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "4b2408b89c27",
+      "fecha_publicacion": "2026-12-25T12:27:04-03:00",
+      "fecha_deteccion": "2026-12-25T19:30:15-03:00",
+      "titulo": "🔴 #Tocopilla | Emergencia en plena Navidad: aluvión obliga a evacuar a cerca de 250 personas y provoca corte de la Ruta 1 en Tocopilla https://t.co/Z2V5Qja97W",
+      "evento": "Aluvión / flujo de detritos en Tocopilla",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Antofagasta",
+      "comuna": "Tocopilla",
+      "lat": "-22.088719",
+      "lon": "-70.196066",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/diarioafta/status/2136483877082349754",
+          "fecha": "2026-12-25T12:27:04-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/DhYFLcepgBy/",
+          "fecha": "2026-12-25T13:35:07-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "4590b5ffd3f2",
+      "fecha_publicacion": "2026-12-25T12:18:22-03:00",
+      "fecha_deteccion": "2026-12-25T19:30:15-03:00",
+      "titulo": "#ATENCIÓN La secretaria Nacional de Gestión de Riesgos, Carolina Lozano, informó que, durante la noche del 24 de diciembre y la mañana de hoy, se registraron inundaciones, deslizamientos y afectaciones a la infraestructura vial y servicios básicos en cuatro cantones de #Esmeraldas. Por ejemplo, en la capital de la provincia, se reporta deslizamientos en Winchele, Achiluve y Pines, este último con cierre total de la vía E15, colapso de una vivienda en el sector Pegue, parroquia Camarones e inundaciones en Las Acacias, Gatazo, Tolita 1, La Tormenta, San Rafael, San Jorge Bajo y Lucha de los Pobres.",
+      "evento": "Desborde / inundación en Camarones",
+      "tipo_evento": "desborde_inundacion",
+      "tipo_etiqueta": "Desborde / inundación",
+      "region": "Arica y Parinacota",
+      "comuna": "Camarones",
+      "lat": "-18.963372",
+      "lon": "-69.715191",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/ecendirectotv/posts/atenci%C3%B3n-la-secretaria-nacional-de-gesti%C3%B3n-de-riesgos-carolina-lozano-inform%C3%B3-qu/1695532819253098/",
+          "fecha": "2026-12-25T12:18:22-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "baja",
+      "motivo": "derrumbe de una estructura sin evidencia de terreno ('colapso de una vivienda')"
+    },
     {
       "id": "5e6998bab677",
       "fecha_publicacion": "2026-12-24T17:28:42-03:00",
