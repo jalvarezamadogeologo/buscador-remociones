@@ -1,7 +1,35 @@
 {
-  "actualizado": "2026-12-26 01:43",
-  "total": 310,
+  "actualizado": "2026-12-27 18:54",
+  "total": 311,
   "eventos": [
+    {
+      "id": "ff855888e97a",
+      "fecha_publicacion": "2026-12-27T15:56:54-03:00",
+      "fecha_deteccion": "2026-12-27T18:54:23-03:00",
+      "titulo": "Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias",
+      "evento": "Deslizamiento en Santa Cruz",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "O'Higgins",
+      "comuna": "Santa Cruz",
+      "lat": "-34.640324",
+      "lon": "-71.366130",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/BTVCanalOficial/posts/-el-nuevo-deslizamiento-de-tierra-en-el-sector-de-el-sillar-en-la-carretera-coch/122390735126055018/",
+          "fecha": "2026-12-27T15:56:54-03:00"
+        },
+        {
+          "medio": "La Voz de Tarija",
+          "url": "https://lavozdetarija.com/2026/12/27/santa-cruz-en-alerta-fallecen-una-madre-y-sus-tres-hijos-tras-el-derrumbe-de-su-vivienda-en-camiri-por-las-lluvias/",
+          "fecha": "2026-12-27T18:11:16-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "dfa7a60cd56d",
       "fecha_publicacion": "2026-12-25T21:01:45-03:00",
