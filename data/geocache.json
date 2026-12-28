@@ -282,5 +282,13 @@
   "linares chile": {
     "lat": -35.8452905,
     "lon": -71.5977173
+  },
+  "alto hospicio chile": {
+    "lat": -20.2700478,
+    "lon": -70.1009162
+  },
+  "nuble chile": {
+    "lat": -36.6331577,
+    "lon": -71.9384821
   }
 }

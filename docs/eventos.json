@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-27 18:54",
-  "total": 311,
+  "actualizado": "2026-12-28 12:40",
+  "total": 313,
   "eventos": [
+    {
+      "id": "68838b09b7c5",
+      "fecha_publicacion": "2026-12-28T09:12:22-03:00",
+      "fecha_deteccion": "2026-12-28T12:40:00-03:00",
+      "titulo": "AHORA 🌐 Desprendimiento de frutas y verduras desde vehículo en ruta 5 sur en Ñuble.",
+      "evento": "Caída de rocas en Nuble",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Nuble",
+      "comuna": "",
+      "lat": "-36.633158",
+      "lon": "-71.938482",
+      "fuentes": [
+        {
+          "medio": "ñuble online",
+          "url": "https://nubleonline.cl/ahora-%F0%9F%8C%90-desprendimiento-de-frutas-y-verduras-desde-vehiculo-en-ruta-5-sur-en-nuble/",
+          "fecha": "2026-12-28T09:12:22-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "8b7ebefe8c92",
+      "fecha_publicacion": "2026-12-28T06:40:00-03:00",
+      "fecha_deteccion": "2026-12-28T12:40:00-03:00",
+      "titulo": "Alto Hospicio: reparación del socavón está en licitación y MOP se compromete a reabrir el Zigzag",
+      "evento": "Socavón en Alto Hospicio",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Tarapaca",
+      "comuna": "Alto Hospicio",
+      "lat": "-20.270048",
+      "lon": "-70.100916",
+      "fuentes": [
+        {
+          "medio": "Radio Paulina",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSE5kZ2NReDIwdTMzVkxDZmhSbmdSTklfSUpNUWV1OWdRVWJFdjItZ05LOWtaNWxiaUdjVlZsWGdQOEdUM0Y3ejV5cllpbm9mb3JjX3dBdVZnUWc4TF9yWThsYVE0bnJjeFZaZkhyM3FSbXJTaF9tbkxxMWowVVNQMENnU042a0c0c0paQXZn?oc=5",
+          "fecha": "2026-12-28T06:40:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "ff855888e97a",
       "fecha_publicacion": "2026-12-27T11:28:18-03:00",
@@ -251,6 +297,11 @@
           "medio": "Instagram",
           "url": "https://www.instagram.com/reel/DhYFLcepgBy/",
           "fecha": "2026-12-25T13:35:07-03:00"
+        },
+        {
+          "medio": "EMOL",
+          "url": "https://www.emol.com/noticias/Nacional/2026/12/28/1221132/aluvion-senapred-alerta-amarilla.html",
+          "fecha": "2026-12-27T23:48:00-03:00"
         }
       ],
       "estado": "nuevo",
