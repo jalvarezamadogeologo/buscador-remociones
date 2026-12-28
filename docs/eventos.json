@@ -4,7 +4,7 @@
   "eventos": [
     {
       "id": "ff855888e97a",
-      "fecha_publicacion": "2026-12-27T15:56:54-03:00",
+      "fecha_publicacion": "2026-12-27T11:28:18-03:00",
       "fecha_deteccion": "2026-12-27T18:54:23-03:00",
       "titulo": "Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias",
       "evento": "Deslizamiento en Santa Cruz",
@@ -16,14 +16,19 @@
       "lon": "-71.366130",
       "fuentes": [
         {
+          "medio": "X",
+          "url": "https://x.com/Canal_BoliviaTV/status/2137193861248143631",
+          "fecha": "2026-12-27T11:28:18-03:00"
+        },
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/DhdkDjMF1R4/",
+          "fecha": "2026-12-27T15:24:16-03:00"
+        },
+        {
           "medio": "Facebook",
           "url": "https://www.facebook.com/BTVCanalOficial/posts/-el-nuevo-deslizamiento-de-tierra-en-el-sector-de-el-sillar-en-la-carretera-coch/122390735126055018/",
           "fecha": "2026-12-27T15:56:54-03:00"
-        },
-        {
-          "medio": "La Voz de Tarija",
-          "url": "https://lavozdetarija.com/2026/12/27/santa-cruz-en-alerta-fallecen-una-madre-y-sus-tres-hijos-tras-el-derrumbe-de-su-vivienda-en-camiri-por-las-lluvias/",
-          "fecha": "2026-12-27T18:11:16-03:00"
         }
       ],
       "estado": "nuevo",
@@ -93,6 +98,11 @@
           "medio": "Facebook",
           "url": "https://www.facebook.com/nuevatvnacional/posts/nueva-tv-nacional-deslizamiento-de-toneladas-de-basura-en-el-botadero-de-jaquira/1880840480424634/",
           "fecha": "2026-12-25T20:46:29-03:00"
+        },
+        {
+          "medio": "X",
+          "url": "https://x.com/infobaeamerica/status/2137307539603911120/photo/1",
+          "fecha": "2026-12-27T19:00:01-03:00"
         }
       ],
       "estado": "nuevo",
