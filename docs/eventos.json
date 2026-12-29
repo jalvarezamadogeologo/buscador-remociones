@@ -1,7 +1,81 @@
 {
-  "actualizado": "2026-12-29 11:36",
-  "total": 315,
+  "actualizado": "2026-12-29 20:08",
+  "total": 318,
   "eventos": [
+    {
+      "id": "dadddf1218af",
+      "fecha_publicacion": "2026-12-29T14:42:00-03:00",
+      "fecha_deteccion": "2026-12-29T20:08:03-03:00",
+      "titulo": "Comienza la 'avalancha' de tormentas en California: El Niño trae lluvia, inundaciones y deslaves",
+      "evento": "Alud / avalancha en Los Angeles",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "Biobio",
+      "comuna": "Los Angeles",
+      "lat": "-37.470745",
+      "lon": "-72.351686",
+      "fuentes": [
+        {
+          "medio": "Los Angeles Times",
+          "url": "https://www.latimes.com/espanol/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
+          "fecha": "2026-12-29T14:42:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "1021b12f0115",
+      "fecha_publicacion": "2026-12-29T12:00:00-03:00",
+      "fecha_deteccion": "2026-12-29T20:08:03-03:00",
+      "titulo": "La Pacific Coast Highway permanece cerrada por un deslizamiento de tierra entre los condados de Los Ángeles y Ventura",
+      "evento": "Deslizamiento en Los Angeles",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Biobio",
+      "comuna": "Los Angeles",
+      "lat": "-37.470745",
+      "lon": "-72.351686",
+      "fuentes": [
+        {
+          "medio": "Secret Los Angeles",
+          "url": "https://secretlosangeles.com/es/cierre-de-la-pacific-coast-highway-diciembre-de-2026/",
+          "fecha": "2026-12-29T12:00:00-03:00"
+        },
+        {
+          "medio": "Excelsior California",
+          "url": "https://www.excelsiorcalifornia.com/2026/12/29/la-pacific-coast-highway-permanece-cerrada-por-un-deslizamiento-de-tierra-entre-los-condados-de-los-angeles-y-ventura/",
+          "fecha": "2026-12-29T17:09:51-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "a28c7b448bc8",
+      "fecha_publicacion": "2026-12-29T11:42:34-03:00",
+      "fecha_deteccion": "2026-12-29T20:08:03-03:00",
+      "titulo": "🚧 Seguimos trabajando en Puerto Santa Ana para atender el deslizamiento de tierra. Con equipos técnicos y maquinaria en territorio, ejecutamos labores de evaluación y retiro de material, priorizando la seguridad de la ciudadanía. Pedimos evitar transitar por el sector y mantenerse informados a través de nuestros canales oficiales. #AquíEstamos #GuayaquilNoSeDetiene Tatiana Coronel F",
+      "evento": "Deslizamiento en Coronel",
+      "tipo_evento": "deslizamiento",
+      "tipo_etiqueta": "Deslizamiento",
+      "region": "Biobio",
+      "comuna": "Coronel",
+      "lat": "-37.016471",
+      "lon": "-73.156195",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/alcaldiaguayaquil/posts/seguimos-trabajando-en-puerto-santa-ana-para-atender-el-deslizamiento-de-tierra/1634404158718959/",
+          "fecha": "2026-12-29T11:42:34-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "401464d329e0",
       "fecha_publicacion": "2026-12-28T19:03:18-03:00",
