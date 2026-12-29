@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-28 12:40",
-  "total": 313,
+  "actualizado": "2026-12-28 22:30",
+  "total": 314,
   "eventos": [
+    {
+      "id": "62b7864e2fb9",
+      "fecha_publicacion": "2026-12-28T17:34:34-03:00",
+      "fecha_deteccion": "2026-12-28T22:30:40-03:00",
+      "titulo": "#Valencia - Los Ríos DUCTO CAJÓN QUE TENÍA UN SOCAVÓN EN LA VÍA AL VERGEL, FUE TAPADO. Hace unos días realizamos un reportaje sobre el peligro que presentaba un socavón en este ducto cajón en la importante vía Al Vergel, a la altura de la entrada al RCTO. Costa Azul. Hoy pudimos constatar de qué se había dado solución. GRACIAS TOTALES",
+      "evento": "Socavón en Los Rios",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "Los Rios",
+      "comuna": "",
+      "lat": "-39.974275",
+      "lon": "-72.667701",
+      "fuentes": [
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/valenciadigitalec/posts/valencia-los-r%C3%ADos-ducto-caj%C3%B3n-que-ten%C3%ADa-un-socav%C3%B3n-en-la-v%C3%ADa-al-vergel-fue-tapad/1630931605727435/",
+          "fecha": "2026-12-28T17:34:34-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "68838b09b7c5",
       "fecha_publicacion": "2026-12-28T09:12:22-03:00",
