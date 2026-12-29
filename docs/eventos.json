@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-28 22:30",
-  "total": 314,
+  "actualizado": "2026-12-29 11:36",
+  "total": 315,
   "eventos": [
+    {
+      "id": "401464d329e0",
+      "fecha_publicacion": "2026-12-28T19:03:18-03:00",
+      "fecha_deteccion": "2026-12-29T11:36:40-03:00",
+      "titulo": "#SinRodeos | Álvaro Videla, académico, sobre emergencia en tranque Pérez Caldera: \"El escenario más catastrófico es que la solución haga camino y genere una filtración. Por muy pequeña que sea, no se va a poder detener. (Se puede generar) un aluvión",
+      "evento": "Aluvión / flujo de detritos en Caldera",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Atacama",
+      "comuna": "Caldera",
+      "lat": "-27.067554",
+      "lon": "-70.822205",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/T13/status/2137670754317787510",
+          "fecha": "2026-12-28T19:03:18-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "62b7864e2fb9",
       "fecha_publicacion": "2026-12-28T17:34:34-03:00",
@@ -65,6 +88,16 @@
           "medio": "Radio Paulina",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSE5kZ2NReDIwdTMzVkxDZmhSbmdSTklfSUpNUWV1OWdRVWJFdjItZ05LOWtaNWxiaUdjVlZsWGdQOEdUM0Y3ejV5cllpbm9mb3JjX3dBdVZnUWc4TF9yWThsYVE0bnJjeFZaZkhyM3FSbXJTaF9tbkxxMWowVVNQMENnU042a0c0c0paQXZn?oc=5",
           "fecha": "2026-12-28T06:40:00-03:00"
+        },
+        {
+          "medio": "Vilas Radio",
+          "url": "https://vilasradio.cl/alto-hospicio-solicito-acelerar-licitacion-por-socavon-en-ruta-a-16-y-rehabilitacion-del-zigzag/",
+          "fecha": "2026-12-28T22:30:00-03:00"
+        },
+        {
+          "medio": "Facebook",
+          "url": "https://www.facebook.com/VilasRadioFM/posts/-alto-hospicio-solicit%C3%B3-acelerar-licitaci%C3%B3n-por-socav%C3%B3n-en-ruta-a-16-y-rehabilit/1912057997589181/",
+          "fecha": "2026-12-28T22:30:03-03:00"
         }
       ],
       "estado": "nuevo",
