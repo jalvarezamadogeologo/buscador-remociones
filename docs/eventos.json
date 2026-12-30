@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-29 20:08",
-  "total": 318,
+  "actualizado": "2026-12-30 02:04",
+  "total": 319,
   "eventos": [
+    {
+      "id": "580e3acfc116",
+      "fecha_publicacion": "2026-12-29T20:10:53-03:00",
+      "fecha_deteccion": "2026-12-30T02:04:44-03:00",
+      "titulo": "⚠️ ¡Precaución! Desprendimiento de carga km 328 (dirección al sur), sector Retiro, Tránsito habilitado. Personal de la Concesionaria en el lugar. #Ruta5Sur @RedMaule @RNE_Maule_ @EnLineaMaule @infobiobio @Informa_100 @MauleNoticias @mop_",
+      "evento": "Caída de rocas en Maule",
+      "tipo_evento": "caida_rocas",
+      "tipo_etiqueta": "Caída de rocas",
+      "region": "Maule",
+      "comuna": "",
+      "lat": "-35.597228",
+      "lon": "-71.488680",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/Ruta5Survias/status/2138050151931420687",
+          "fecha": "2026-12-29T20:10:53-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "dadddf1218af",
       "fecha_publicacion": "2026-12-29T14:42:00-03:00",
