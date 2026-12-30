@@ -1,7 +1,76 @@
 {
-  "actualizado": "2026-12-30 02:04",
-  "total": 319,
+  "actualizado": "2026-12-30 20:37",
+  "total": 322,
   "eventos": [
+    {
+      "id": "3fe0953d31f7",
+      "fecha_publicacion": "2026-12-30T19:59:53-03:00",
+      "fecha_deteccion": "2026-12-30T20:37:38-03:00",
+      "titulo": "Un alud de barro y piedras complicó la circulación sobre la Ruta 41-CH, en Chile, camino que conecta el complejo aduanero argentino del Paso Internacional de Agua Negra con la comuna de Vicuña. El fenómeno representa una nueva dificultad para el corr",
+      "evento": "Alud / avalancha en Vicuna",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "Coquimbo",
+      "comuna": "Vicuna",
+      "lat": "-30.034048",
+      "lon": "-70.712670",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/Dhlx_smN7dL/",
+          "fecha": "2026-12-30T19:59:53-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "b24d382e8078",
+      "fecha_publicacion": "2026-12-30T14:18:52-03:00",
+      "fecha_deteccion": "2026-12-30T20:37:38-03:00",
+      "titulo": "Un socavón en la Ruta CH-41, en el lado chileno, interrumpió totalmente el tránsito hacia el Paso de Agua Negra por el desborde del río Turbio. El daño suma otra dificultad para la habilitación del corredor internacional, que aún no fue abierto en la tem… htt",
+      "evento": "Socavón en Chile",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "X",
+          "url": "https://x.com/sanjuantv/status/2138323949821767749",
+          "fecha": "2026-12-30T14:18:52-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "d266e7ae6b3b",
+      "fecha_publicacion": "2026-12-30T14:04:01-03:00",
+      "fecha_deteccion": "2026-12-30T20:37:38-03:00",
+      "titulo": "Un socavón en la ruta chilena por Agua Negra sumó otro obstáculo para la apertura del paso",
+      "evento": "Socavón en Chile",
+      "tipo_evento": "socavon",
+      "tipo_etiqueta": "Socavón",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "Diario 13 San Juan",
+          "url": "https://www.canal13sanjuan.com/san-juan/un-socavon-en-la-ruta-chilena-por-agua-negra-sumo-otro-obstaculo-para-la-apertura-del-paso_a6b3531ce81a7620217c1fbd8",
+          "fecha": "2026-12-30T14:04:01-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "580e3acfc116",
       "fecha_publicacion": "2026-12-29T20:10:53-03:00",
