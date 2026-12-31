@@ -1,6 +1,31 @@
 {
-  "total": 322,
+  "total": 323,
   "eventos": [
+    {
+      "id": "186bec882d8a",
+      "fecha_publicacion": "2026-12-31T07:42:33-03:00",
+      "fecha_deteccion": "2026-12-31T10:56:09-03:00",
+      "titulo": "Del regreso de Karen Rojo al aluvión de Tocopilla: las noticias que marcaron el 2026 en Antofagasta",
+      "tipo_evento": "aluvion",
+      "tipo_etiqueta": "Aluvión / flujo de detritos",
+      "region": "Antofagasta",
+      "comuna": "Tocopilla",
+      "lat": "-22.088719",
+      "lon": "-70.196066",
+      "fuente_1": "Timeline.cl",
+      "url_1": "https://www.timeline.cl/del-regreso-de-karen-rojo-al-aluvion-de-tocopilla-las-noticias-que-marcaron-el-2026-en-antofagasta/",
+      "fecha_1": "2026-12-31T07:42:33-03:00",
+      "fuente_2": "",
+      "url_2": "",
+      "fecha_2": "",
+      "fuente_3": "",
+      "url_3": "",
+      "fecha_3": "",
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": "",
+      "issue": "302"
+    },
     {
       "id": "3fe0953d31f7",
       "fecha_publicacion": "2026-12-30T19:59:53-03:00",
