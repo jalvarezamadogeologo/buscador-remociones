@@ -1,6 +1,31 @@
 {
-  "total": 323,
+  "total": 324,
   "eventos": [
+    {
+      "id": "f9b87db42649",
+      "fecha_publicacion": "2026-12-31T17:43:53-03:00",
+      "fecha_deteccion": "2026-12-31T20:11:33-03:00",
+      "titulo": "Hasta Marcela Cubillos le paró el carro: avalancha de reacciones por nuevos y polémicos dichos del Embajador de Chile en EEUU",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuente_1": "La Cuarta",
+      "url_1": "https://www.lacuarta.com/chile/noticia/hasta-marcela-cubillos-le-paro-el-carro-avalancha-de-reacciones-por-nuevos-y-polemicos-dichos-del-embajador-de-chile-en-eeuu/",
+      "fecha_1": "2026-12-31T17:43:53-03:00",
+      "fuente_2": "",
+      "url_2": "",
+      "fecha_2": "",
+      "fuente_3": "",
+      "url_3": "",
+      "fecha_3": "",
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": "",
+      "issue": "303"
+    },
     {
       "id": "186bec882d8a",
       "fecha_publicacion": "2026-12-31T07:42:33-03:00",
