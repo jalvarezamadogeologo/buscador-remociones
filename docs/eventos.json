@@ -1,7 +1,30 @@
 {
-  "actualizado": "2026-12-31 20:11",
-  "total": 324,
+  "actualizado": "2027-01-01 11:33",
+  "total": 325,
   "eventos": [
+    {
+      "id": "bb7e490494c4",
+      "fecha_publicacion": "2027-01-01T10:02:34-03:00",
+      "fecha_deteccion": "2027-01-01T11:33:19-03:00",
+      "titulo": "Avalancha sepulta un pueblo en Cachemira: Buscan sobrevivientes y temen que haya 65 fallecidos",
+      "evento": "Alud / avalancha en Chile",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "",
+      "comuna": "",
+      "lat": "",
+      "lon": "",
+      "fuentes": [
+        {
+          "medio": "CNN Chile",
+          "url": "https://www.cnnchile.com/mundo/avalancha-sepulta-un-pueblo-en-cachemira-buscan-sobrevivientes-y-temen-que-haya-65-fallecidos/",
+          "fecha": "2027-01-01T10:02:34-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "f9b87db42649",
       "fecha_publicacion": "2026-12-31T17:43:53-03:00",
