@@ -1,7 +1,30 @@
 {
-  "actualizado": "2027-01-01 20:16",
-  "total": 326,
+  "actualizado": "2027-01-02 01:58",
+  "total": 328,
   "eventos": [
+    {
+      "id": "583d266e6924",
+      "fecha_publicacion": "2027-01-01T20:49:59-03:00",
+      "fecha_deteccion": "2027-01-02T01:58:06-03:00",
+      "titulo": "🚨 MOMENTOS DE TENSIÓN EN UNA FIESTA DE AÑO NUEVO EN SANTIAGO Llegaron videos al WhatsApp de Info del Estero que muestran los instantes previos a una avalancha en una de las celebraciones realizadas sobre avenida Núñez del Prado. Seg",
+      "evento": "Alud / avalancha en Santiago",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "Metropolitana",
+      "comuna": "Santiago",
+      "lat": "-33.437700",
+      "lon": "-70.651067",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/reel/DhqJ_ITSCjh/",
+          "fecha": "2027-01-01T20:49:59-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "ec2abc2ddae7",
       "fecha_publicacion": "2027-01-01T17:02:00-03:00",
@@ -19,6 +42,29 @@
           "medio": "Meteored Chile",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYnFUdlI3dUMxOTJiMlFGb1JLc0tPVGhmSGkyV2ZmZ0ZzQkhCbFNpVS1JejBTQVRrWEpHS0RENGhkSjJaeHJrQ3VtSmw1Z3JUXzJQRXZWUi16b09hNFg3VVViT1hsTGdqcktkYWRzSGVyWEdDSHNoTEJvS1NiSklTUmdUdUlnUXRmT0pyUWt1REI3UjBMWWo3dm44WXMxaGthbVhIeHpPd2xISUp4a3JLUjZacWtCeHpsM3BmNXFla0RHN2xlWXFSbWhkVHdPYllsNnlDUlZxQks1a2Zqb1VGbHl3?oc=5",
           "fecha": "2027-01-01T17:02:00-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
+    {
+      "id": "4727e0029b03",
+      "fecha_publicacion": "2027-01-01T11:44:13-03:00",
+      "fecha_deteccion": "2027-01-02T01:58:06-03:00",
+      "titulo": "Sería una pena que, de entre la avalancha de novedades, muchos lectores no se acercaran a visitar este 'Museo de la Bruma', comisionado por el chileno Galo Ghigliotto (Valdivia, 1977), escritor de registros en poesía, novela y narrativa breve. Este 'Museo d",
+      "evento": "Alud / avalancha en Valdivia",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "Los Rios",
+      "comuna": "Valdivia",
+      "lat": "-39.814126",
+      "lon": "-73.245986",
+      "fuentes": [
+        {
+          "medio": "Instagram",
+          "url": "https://www.instagram.com/p/DhqC4zYkj09/",
+          "fecha": "2027-01-01T11:44:13-03:00"
         }
       ],
       "estado": "nuevo",
