@@ -1,7 +1,30 @@
 {
-  "actualizado": "2027-01-02 01:58",
-  "total": 328,
+  "actualizado": "2027-01-02 10:04",
+  "total": 329,
   "eventos": [
+    {
+      "id": "448d4145c476",
+      "fecha_publicacion": "2027-01-02T00:02:39-03:00",
+      "fecha_deteccion": "2027-01-02T10:04:42-03:00",
+      "titulo": "El difícil 2026 de Portillo: Muerte de su histórico dueño, fatal avalancha y más de un mes con la ruta cerrada",
+      "evento": "Alud / avalancha en Portillo",
+      "tipo_evento": "alud",
+      "tipo_etiqueta": "Alud / avalancha",
+      "region": "Valparaiso",
+      "comuna": "Portillo",
+      "lat": "-32.836418",
+      "lon": "-70.129083",
+      "fuentes": [
+        {
+          "medio": "Diario El Heraldo · Linares Chile",
+          "url": "https://www.diarioelheraldo.cl/noticia/el-dificil-2026-de-portillo-muerte-de-su-historico-dueno-fatal-avalancha-y-mas-de-un-mes-con-la-ruta-cerrada",
+          "fecha": "2027-01-02T00:02:39-03:00"
+        }
+      ],
+      "estado": "nuevo",
+      "confianza": "alta",
+      "motivo": ""
+    },
     {
       "id": "583d266e6924",
       "fecha_publicacion": "2027-01-01T20:49:59-03:00",
